@@ -1,0 +1,5 @@
+{
+  "appId": "com.worklog.app",
+  "appName": "WorkLog",
+  "webDir": "dist"
+}
